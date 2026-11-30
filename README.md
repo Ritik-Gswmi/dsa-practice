@@ -2,7 +2,7 @@
 
 A collection of my Data Structures and Algorithms practice problems solved using **C++**.
 
-This repository documents my problem-solving journey, covering programming fundamentals, algorithms, and important data structures.
+This repository documents my problem-solving journey, covering programming fundamentals, mathematical problems, patterns, arrays, and eventually more advanced data structures and algorithms.
 
 ## 🎯 Goals
 
@@ -16,6 +16,60 @@ This repository documents my problem-solving journey, covering programming funda
 
 - **Language:** C++
 - **Compiler:** GCC / G++
+- **Version Control:** Git & GitHub
+
+## 📚 Topics & Progress
+
+| Topic | Problems |
+|---|---:|
+| Programming Basics | 15 |
+| Pattern Printing | 5 |
+| Arrays | 15 |
+| **Total** | **35** |
+
+
+## ▶️ How to Compile and Run
+
+Navigate to the repository directory and use the following commands to compile and run any C++ solution.
+
+**Linux / macOS:**
+
+```bash
+g++ <filename>.cpp -o solution
+./solution
+```
+
+**Example:**
+
+```bash
+g++ Arrays/01.Max_Min_Element.cpp -o solution
+./solution
+```
+
+**Windows (PowerShell):**
+
+```powershell
+g++ <filename>.cpp -o solution.exe
+.\solution.exe
+```
+
+**Example:**
+
+```powershell
+g++ Arrays/01.Max_Min_Element.cpp -o solution.exe
+.\solution.exe
+```
+
+*Make sure GCC/G++ is installed and available in your system's PATH.*
+
+## 📈 Practice Approach
+
+- Solve problems topic by topic.
+- Start with basic problems and gradually increase difficulty.
+- Focus on understanding the logic before optimizing.
+- Analyze time and space complexity.
+- Maintain individual solutions for every problem.
+- Commit solutions one problem at a time to track progress.
 
 ---
 
