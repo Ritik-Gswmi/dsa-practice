@@ -26,8 +26,8 @@ This repository documents my problem-solving journey, covering programming funda
 | Pattern Printing | 5 |
 | Arrays | 15 |
 | Strings | 10 |
-| Searching & Sorting | 5 |
-| **Total** | **50** |
+| Searching & Sorting | 6 |
+| **Total** | **51** |
 
 
 ## ▶️ How to Compile and Run
