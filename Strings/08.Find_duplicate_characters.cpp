@@ -10,17 +10,17 @@ int main() {
     int freq[256] = {0};
 
     for (int i = 0; i < str.length(); i++) {
-        freq[(unsigned char)str[i]]++;
+        freq[str[i]]++;
     }
 
     for (int i = 0; i < str.length(); i++) {
         char ch = str[i];
 
-        if (freq[(unsigned char)ch] > 1) {
+        if (freq[ch] > 1) {
             cout << ch << ": "
-                 << freq[(unsigned char)ch] << endl;
+                 << freq[ch] << endl;
 
-            freq[(unsigned char)ch] = 0;
+            freq[ch] = 0;
         }
     }
 
