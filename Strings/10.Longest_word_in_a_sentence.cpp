@@ -11,8 +11,8 @@ int main() {
     string longest = "";
 
     for (int i = 0; i <= str.length(); i++) {
-
-        if (str[i] != ' ' && str[i] != '\0') {
+        // End the word at spaces or once i reaches the end of the string
+        if (i < str.length() && str[i] != ' ') {
             word += str[i];
         } else {
             if (word.length() > longest.length()) {
