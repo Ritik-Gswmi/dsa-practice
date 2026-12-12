@@ -10,11 +10,11 @@ int main() {
     int freq[256] = {0};
 
     for (int i = 0; i < str.length(); i++) {
-        freq[(unsigned char)str[i]]++;
+        freq[str[i]]++;
     }
 
     for (int i = 0; i < str.length(); i++) {
-        if (freq[(unsigned char)str[i]] == 1) {
+        if (freq[str[i]] == 1) {
             cout << str[i];
             return 0;
         }
