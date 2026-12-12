@@ -15,6 +15,7 @@ int main() {
 
     string combined = str1 + str1;
 
+    // string::npos ("no position") is returned by find() when str2 is not found
     if (combined.find(str2) != string::npos) {
         cout << "Rotation";
     } else {
