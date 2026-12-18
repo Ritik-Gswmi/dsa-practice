@@ -27,8 +27,8 @@ This repository documents my problem-solving journey, covering programming funda
 | Arrays | 15 |
 | Strings | 10 |
 | Searching & Sorting | 8 |
-| LeetCode | 4 |
-| **Total** | **57** |
+| LeetCode | 5 |
+| **Total** | **58** |
 
 
 ## ▶️ How to Compile and Run
